@@ -1,6 +1,6 @@
 {% docs __overview__ %}
 
-## Bem-vindo ao Projeto de Dados
+## Bem-vindo ao Projeto de Dados DBT CORE
 
 Esse é o seu projeto DBT para transformação de dados.
 
