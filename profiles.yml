@@ -1,4 +1,4 @@
-dbt_core_trainning:
+dbt_core_trainning_profile_1:
   outputs:
     dev:
       catalog: "{{ env_var('CATALOG') }}"
